@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1782326968305,
+    "pizza_id": 1,
+    "pizza_nome": "Margherita",
+    "quantity": 2,
+    "customer_name": "Teste Automático",
+    "address": "Av. Exemplo, 123",
+    "total": 70.0,
+    "created_at": "2026-06-24T15:49:28.305595Z"
+  },
+  {
+    "id": 1782338560046,
+    "pizza_id": 1,
+    "pizza_nome": "Margherita",
+    "quantity": 1,
+    "customer_name": "Cliente",
+    "address": "Rua B",
+    "total": 35.0,
+    "created_at": "2026-06-24T19:02:40.047005Z"
+  }
+]
